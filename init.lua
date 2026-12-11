@@ -1,0 +1,13 @@
+require('plugins.theme')
+require('plugins.lualine')
+require('plugins.nvim-tree')
+require('plugins.lsp')
+require('plugins.autocomplete')
+require('config.keymap')
+require('config.setups')
+
+vim.pack.add({
+  "https://github.com/junegunn/fzf",
+  "https://github.com/junegunn/fzf.vim",
+})
+

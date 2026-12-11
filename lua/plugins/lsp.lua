@@ -1,0 +1,34 @@
+vim.pack.add{
+  { src = 'https://github.com/neovim/nvim-lspconfig' },
+}
+
+--vim.lsp.config('jdtls', {
+--  cmd = { '/home/omarortega/jdt-language-server-latest/bin/jdtls' },
+--})
+--
+
+vim.lsp.config('jdtls', {
+  cmd = { '/home/omarortega/jdt-language-server-latest/bin/jdtls' },
+  filetypes = { 'java' },
+  root_markers = { 'pom.xml', 'build.gradle', 'build.gradle.kts', '.git' },
+})
+
+vim.lsp.config('ts_ls', {
+  cmd = { 'typescript-language-server', '--stdio' },
+  filetypes = { 'javascript', 'javascriptreact', 'typescript', 'typescriptreact' },
+  root_markers = { 'package.json', 'tsconfig.json', 'jsconfig.json', '.git' },
+})
+
+vim.lsp.config('lua_ls', {
+  cmd = { 'lua-language-server' },
+  filetypes = { 'lua' },
+  root_markers = { '.luarc.json', '.luarc.jsonc', '.git' },
+})
+
+-- Pass a list of server names (not comma-separated strings)
+vim.lsp.enable({ 'jdtls', 'ts_ls', 'lua_ls' })
+
+
+
+
+
