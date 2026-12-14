@@ -1,4 +1,4 @@
-require('plugins.theme')
+require('plugins.theme-everforest')
 require('plugins.lualine')
 require('plugins.nvim-tree')
 require('plugins.lsp')
