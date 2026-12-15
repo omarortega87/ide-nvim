@@ -2,10 +2,6 @@ vim.pack.add{
   { src = 'https://github.com/neovim/nvim-lspconfig' },
 }
 
---vim.lsp.config('jdtls', {
---  cmd = { '/home/omarortega/jdt-language-server-latest/bin/jdtls' },
---})
---
 
 vim.lsp.config('jdtls', {
   cmd = { '/home/omarortega/jdt-language-server-latest/bin/jdtls' },
@@ -28,7 +24,21 @@ vim.lsp.config('lua_ls', {
 -- Pass a list of server names (not comma-separated strings)
 vim.lsp.enable({ 'jdtls', 'ts_ls', 'lua_ls' })
 
+local signs = {
+  text = {
+    [vim.diagnostic.severity.ERROR] = "",
+    [vim.diagnostic.severity.WARN]  = "",
+    [vim.diagnostic.severity.INFO]  = "",
+    [vim.diagnostic.severity.HINT]  = "",
+  },
+}
 
+vim.diagnostic.config({
+	virtual_text = { prefix =  "●" },
+	signs = signs,
+	underline = true,
+	severity_sort = true,
+})
 
 
 
