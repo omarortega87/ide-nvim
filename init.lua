@@ -3,6 +3,7 @@ require('plugins.lualine')
 require('plugins.nvim-tree')
 require('plugins.lsp')
 require('plugins.autocomplete')
+require('plugins.markdown-preview')
 require('config.keymap')
 require('config.setups')
 

@@ -4,7 +4,7 @@ vim.pack.add{
 
 
 vim.lsp.config('jdtls', {
-  cmd = { '/home/omarortega/jdt-language-server-latest/bin/jdtls' },
+  cmd = { '/Users/omarortega/jdtls/jdt-language-server-latest/bin/jdtls' },
   filetypes = { 'java' },
   root_markers = { 'pom.xml', 'build.gradle', 'build.gradle.kts', '.git' },
 })
