@@ -5,6 +5,7 @@ require('plugins.lsp')
 require('plugins.autocomplete')
 require('plugins.markdown-preview')
 require('plugins.linter')
+require('plugins.blink')
 require('config.keymap')
 require('config.setups')
 

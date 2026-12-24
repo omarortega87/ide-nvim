@@ -34,11 +34,11 @@ vim.api.nvim_create_autocmd("LspAttach", {
     map("<leader>q", vim.diagnostic.setloclist, "Diagnostics to location list")
 
     -- Built-in completion, when supported
-    if client and client:supports_method("textDocument/completion") then
-      vim.lsp.completion.enable(true, client.id, buf, {
-        autotrigger = true,
-      })
-    end
+--    if client and client:supports_method("textDocument/completion") then
+--      vim.lsp.completion.enable(true, client.id, buf, {
+--        autotrigger = true,
+--      })
+--    end
   end,
 })
 

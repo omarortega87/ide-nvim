@@ -2,6 +2,11 @@ vim.pack.add{
   { src = 'https://github.com/neovim/nvim-lspconfig' },
 }
 
+vim.lsp.config('pyright', {
+  cmd = { "pyright-langserver", "--stdio" },
+  filetypes = { "python" },
+  root_markers =  { "pyrightconfig.json", "pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", "Pipfile", ".git" },
+})
 
 vim.lsp.config('jdtls', {
   cmd = { '/Users/omarortega/jdtls/jdt-language-server-latest/bin/jdtls' },
@@ -22,7 +27,7 @@ vim.lsp.config('lua_ls', {
 })
 
 -- Pass a list of server names (not comma-separated strings)
-vim.lsp.enable({ 'jdtls', 'ts_ls', 'lua_ls' })
+vim.lsp.enable({ 'jdtls', 'ts_ls', 'lua_ls', 'pyright'})
 
 local signs = {
   text = {
