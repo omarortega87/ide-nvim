@@ -68,6 +68,10 @@
       "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
+    "nvim-lint": {
+      "rev": "f6809e3dd663da341a8f9d48307fa43948a0f8e2",
+      "src": "https://codeberg.org/mfussenegger/nvim-lint"
+    },
     "nvim-lspconfig": {
       "rev": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731",
       "src": "https://github.com/neovim/nvim-lspconfig"
