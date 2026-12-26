@@ -2,7 +2,6 @@
 
 This project is supporting different language: Typescript, Java, Python.
 
-
 Blink is used for autocompletion. ![Blink](https://cmp.saghen.dev/installation)
 ---
 
@@ -18,6 +17,7 @@ While `typescript-language-server` will likely eventually be replaced by [tsc](#
 for TypeScript, `typescript-language-server` may still be useful for features such as es5 support.
 
 `typescript-language-server` depends on `typescript`. Both packages can be installed via `npm`:
+
 ```sh
 # if you are using `ts_ls` you will need to install a `typescript` version < 7 for now
 npm install -g typescript@<version> typescript-language-server
@@ -37,9 +37,7 @@ Here's an example that disables type checking in JavaScript files.
     "target": "es6",
     "checkJs": false
   },
-  "exclude": [
-    "node_modules"
-  ]
+  "exclude": ["node_modules"]
 }
 ```
 
@@ -47,6 +45,7 @@ If you also have a `deno.json` or a `deno.jsonc` in your project, the `ts_ls` ma
 deno.json is)
 
 Use the `:LspTypescriptSourceAction` command to see "whole file" ("source") code-actions such as:
+
 - organize imports
 - remove unused code
 
@@ -57,14 +56,17 @@ Use the `:LspTypescriptGoToSourceDefinition` command to navigate to the source d
 See the monorepo support documentation for [tsc](#tsc)
 
 Snippet to enable the language server:
+
 ```lua
 vim.lsp.enable('ts_ls')
 ```
 
 Commands:
+
 - editor.action.showReferences
 
 Default config:
+
 - `cmd`: [../lsp/ts_ls.lua:50](../lsp/ts_ls.lua#L50)
 - `commands` :
   ```lua
@@ -95,8 +97,8 @@ Default config:
 
 There is a Typescript linter, to enable it in your project follow the instructions on the page: ![eslint](https://typescript-eslint.io/getting-started/)
 
-
 ## Python
+
 1. Install a language server, e.g. [pyright](doc/configs.md#pyright)
    ```bash
    npm i -g pyright
@@ -152,18 +154,21 @@ export JDTLS_JVM_ARGS="-javaagent:$HOME/.local/share/java/lombok.jar"
 ```
 
 For automatic installation you can use the following unofficial installers/launchers under your own risk:
-  - [jdtls-launcher](https://github.com/eruizc-dev/jdtls-launcher) (Includes lombok support by default)
-    ```lua
-      -- init.lua
-      vim.lsp.config('jdtls', { cmd = { 'jdtls' } })
-    ```
+
+- [jdtls-launcher](https://github.com/eruizc-dev/jdtls-launcher) (Includes lombok support by default)
+  ```lua
+    -- init.lua
+    vim.lsp.config('jdtls', { cmd = { 'jdtls' } })
+  ```
 
 Snippet to enable the language server:
+
 ```lua
 vim.lsp.enable('jdtls')
 ```
 
 Default config:
+
 - `cmd`: [../lsp/jdtls.lua:74](../lsp/jdtls.lua#L74)
 - `filetypes` :
   ```lua
@@ -179,3 +184,14 @@ Default config:
   ```
 
 ---
+
+## Formatters
+
+### Macos
+
+`brew install stylua ruff prettierd prettier google-java-format`
+
+### Arch
+
+`sudo pacman -S stylua ruff prettier`
+`yay -S prettierd google-java-format`
